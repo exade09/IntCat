@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react'
 
-const CONTRACT_ADDRESS = 'b8N6GZdFGsB3j8iq5wxHhFjzX9D7g7J7uMwL7gLpump'
+const CONTRACT_ADDRESS = 'HHM37z6BG4nCdpPwxJvV1MrUqWqpqMVJFRngyuptpump'
 
 const links = {
   x: 'https://x.com/IntCatSol',
@@ -203,7 +203,7 @@ function App() {
             <div className="hero-copy">
               <p className="overline">IntCat / Solana</p>
               <h1>IntCat</h1>
-              <p className="hero-lead">The quiet office cat that found a permanent desk on Solana.</p>
+              <p className="hero-lead">The quiet office cat that found a permanent desk on Solana</p>
 
               <div className="hero-actions">
                 <a className="button button-dark" href={links.pumpfun} target="_blank" rel="noopener noreferrer">
@@ -250,8 +250,8 @@ function App() {
               </figure>
 
               <div className="about-copy" data-reveal>
-                <p>IntCat did not arrive with a loud pitch. He showed up with a black tie, an old monitor, and the patience to keep building.</p>
-                <p>One late shift led him to Solana. The quiet desk became a meeting point for people who prefer consistency over noise.</p>
+                <p>IntCat did not arrive with a loud pitch. He showed up with a black tie, an old monitor, and the patience to keep building</p>
+                <p>One late shift led him to Solana. The quiet desk became a meeting point for people who prefer consistency over noise</p>
                 <blockquote>One clear signal in a very loud feed.</blockquote>
               </div>
             </div>
@@ -263,7 +263,7 @@ function App() {
             <header className="section-heading token-heading" data-reveal>
               <span>02 / Token</span>
               <h2>Only the essentials.</h2>
-              <p>Clear structure. No extra paperwork.</p>
+              <p>Clear structure. No extra paperwork</p>
             </header>
 
             <div className="metrics" data-reveal>
@@ -296,7 +296,7 @@ function App() {
             <div className="community-copy" data-reveal>
               <span className="section-index">03 / Community</span>
               <h2>Pull up a chair.</h2>
-              <p>The office stays calm, but the door is always open. Follow the updates, join the chat, or watch the signal move.</p>
+              <p>The office stays calm, but the door is always open. Follow the updates, join the chat, or watch the signal move</p>
 
               <div className="community-links">
                 <a href={links.x} target="_blank" rel="noopener noreferrer">
@@ -335,7 +335,7 @@ function App() {
             <a href={links.telegram} target="_blank" rel="noopener noreferrer">Telegram</a>
             <a href={links.dexscreener} target="_blank" rel="noopener noreferrer">Dexscreener</a>
           </div>
-          <p>IntCat is a community entertainment project. Crypto assets involve risk.</p>
+          <p>IntCat is a community entertainment project. Crypto assets involve risk</p>
         </div>
       </footer>
     </div>
