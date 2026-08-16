@@ -270,7 +270,6 @@ function App() {
               <article><span>01</span><small>Ticker</small><strong>IntCat</strong></article>
               <article><span>02</span><small>Network</small><strong>Solana</strong></article>
               <article><span>03</span><small>Tax</small><strong>0%</strong></article>
-              <article><span>04</span><small>Type</small><strong>Community</strong></article>
             </div>
 
             <div className="contract-row" data-reveal>
